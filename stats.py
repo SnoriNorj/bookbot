@@ -12,7 +12,7 @@ def sorted_dictionary(dict_of_char):
     for char in dict_of_char:
         list_of_order.append({"char": char,"num":dict_of_char[char]})
     list_of_order.sort(reverse=True,key=sort_on) #use sort to give order to data
-    # do quite understand the key =sort_on , and what the function is doing.
+    # do not quite understand the key =sort_on , and what the function is doing.
     return list_of_order
 
 def num_string_text(text):
