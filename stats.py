@@ -12,7 +12,7 @@ def sorted_dictionary(dict_of_char):
     for char in dict_of_char:
         list_of_order.append({"char": char,"num":dict_of_char[char]})
     list_of_order.sort(reverse=True,key=sort_on) #use sort to give order to data
-    # do not quite understand the key =sort_on , and what the function is doing.
+    # key is using the function sort_on, and sorting based on numerical values from smallest to largest, then it is reversed. 
     return list_of_order
 
 def num_string_text(text):
@@ -21,7 +21,6 @@ def num_string_text(text):
     #we are using the split to separate the strings by whitespace,
     #unless we put a symbol into split(\n) for example
     # it automatically puts strings into a list 
-    # the return is the length of the list 
 
 def num_of_characters(text): # remember you need to have a name for the parameter. otherwise, you need to refer to file you need to use.
     dict_of_char = {}
